@@ -27,7 +27,7 @@ We're looking forward to seeing you on March 3rd at the ACEMS QUT node.
 1:45-3:00 Game Strategy
 > - Jim Albert (Tennis momentum and situational statistics - TBC) (15min)
 > - Australian Institute of Sport (15min)
-> - Di Cooke (Insert title) (15min) 
+> - Di Cooke (Accessing data and developing analysis software, to study game strategies, with examples from tennis and soccer) (15min) 
 
 > - Clinton (video analytics) (15min)
 
