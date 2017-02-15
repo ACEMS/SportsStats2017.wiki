@@ -1,4 +1,4 @@
-Welcome to the SportsStats2016 Workshop wiki!
+Welcome to the ACEMS SportsStats2016 Workshop wiki!
 
 We're looking forward to seeing you on March 3rd at the ACEMS QUT node. 
 
@@ -16,17 +16,17 @@ We're looking forward to seeing you on March 3rd at the ACEMS QUT node.
 11 - 11:15 Morning Tea
 
 11:15 - 12:45 Athlete Performance
-> - David Pyne (further discussion of AIS projects/interests) (15min)
+> - [David Pyne](http://www.ausport.gov.au/ais/performance_support/physiology/our_team/prof_david_pyne) (further discussion of AIS projects/interests) (15min)
 > - Kerrie Mengersen (QUT work with AIS) (15min)
-> - Marijke Pyne (Statistical approaches and challenges for sports research at AIS) (15min)
-> - Nick or Paul (CMJ fatigue study) (15min)
+> - Marijke Pyne (Statistical approaches and challenges for sports research at [AIS](http://www.ausport.gov.au/ais) (15min)
+> - Nick or Paul (CMJ fatigue study - TBC) (15min)
 > - Discussion - who's got ideas: problems and methods (30min)
 
 
 12:45-1:45 Lunch
 
 1:45-3:00 Game Strategy
-> - Jim Albert (Tennis momentum and situational statistics - TBC) (15min)
+> - [Jim Albert](http://www-math.bgsu.edu/~albert/) (Tennis momentum and situational statistics - TBC) (15min)
 > - Australian Institute of Sport (15min)
 > - [Di Cooke](http://dicook.github.io/) (Accessing data and developing analysis software, to study game strategies, with examples from tennis and soccer) (15min) 
 
