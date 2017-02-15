@@ -9,7 +9,7 @@ We're looking forward to seeing you on March 3rd at the ACEMS QUT node.
 
 10 - 11:00am Introductions
 
-> - David Pyne (Australian Institute of Sports Statistics & University of Canberra): Sports research in Australia – current activities and future trends (20min)
+> - [David Pyne](http://www.ausport.gov.au/ais/performance_support/physiology/our_team/prof_david_pyne) ([Australian Institute of Sports Statistics](http://www.ausport.gov.au/ais) & University of Canberra): Sports research in Australia – current activities and future trends (20min)
 
 > - [Jim Albert](http://www-math.bgsu.edu/~albert/) (Bowling Green State University):   (20min)
 
