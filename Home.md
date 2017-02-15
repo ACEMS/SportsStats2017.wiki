@@ -1,6 +1,6 @@
-Welcome to the SportsStats2016 wiki!
+Welcome to the SportsStats2016 Workshop wiki!
 
-We're looking forward to seeing you at the workshop on March 2nd at the ACEMS QUT node. 
+We're looking forward to seeing you on March 3rd at the ACEMS QUT node. 
 
 **Before the workshop** - Go to the Issues page and see what ideas participants have put up, or add a new discussion topic you are interested in. 
 
