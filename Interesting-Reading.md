@@ -1,0 +1,2 @@
+> The [NYTime article](http://www.nytimes.com/interactive/2012/08/05/sports/olympics/the-100-meter-dash-one-race-every-medalist-ever.html?_r=0) about Usain Bolt is fabulous 
+> a [nice article](https://fivethirtyeight.com/features/somebody-get-katie-ledecky-a-time-machine/) about the swimming. 
