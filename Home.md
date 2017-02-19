@@ -28,7 +28,7 @@ We're looking forward to seeing you on March 3rd at the ACEMS QUT node.
 1:45-3:00 Game Strategy
 > - [Jim Albert](http://www-math.bgsu.edu/~albert/): Tennis momentum and situational statistics - TBC (15min)
 > - [Di Cooke](http://dicook.github.io/): Accessing data and developing analysis software, to study game strategies, with examples from tennis and soccer (15min) 
-> - Clinton: TBC (video analytics) (15min)
+> - Clinton Fookes: TBC (video analytics) (15min)
 > - Discussion - who's got ideas: problems and methods (30min)
 
 3:00-3:15 Afternoon Tea
