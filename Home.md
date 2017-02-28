@@ -15,20 +15,21 @@ We're looking forward to seeing you on March 3rd at the ACEMS QUT node.
 
 11 - 11:15 Morning Tea
 
-11:15 - 12:45 Athlete Performance
+11:15 - 1:00 Athlete Performance
 > - [David Pyne](http://www.ausport.gov.au/ais/performance_support/physiology/our_team/prof_david_pyne): further discussion of AIS projects/interests. (15min)
 > - Kerrie Mengersen: QUT's work with AIS (15min)
 > - Marijke Pyne (AIS & UC): Statistical approaches and challenges for sports research at [AIS](http://www.ausport.gov.au/ais) (15min)
-> - Paul Wu: CMJ fatigue study - TBC (15min)
+> - Paul Wu: Fatigue and postural control studies (15min)
+> - Simon Denman: Video Analytics (15min)
 > - Discussion - who's got ideas: problems and methods (30min)
 
 
-12:45-1:45 Lunch
+1:00 - 1:45 Lunch
 
 1:45-3:00 Game Strategy
 > - [Jim Albert](http://www-math.bgsu.edu/~albert/): Tennis momentum and situational statistics - TBC (15min)
 > - [Di Cooke](http://dicook.github.io/): Accessing data and developing analysis software, to study game strategies, with examples from tennis and soccer (15min) 
-> - Simon Denman: TBC (video analytics) (15min)
+> - Simon Harrison: Computational simulation of athletic performance for technique optimisation and injury risk reduction (15)
 > - Discussion - who's got ideas: problems and methods (30min)
 
 3:00-3:15 Afternoon Tea
