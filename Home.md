@@ -28,7 +28,7 @@ We're looking forward to seeing you on March 3rd at the ACEMS QUT node.
 
 1:45-3:00 Game Strategy
 > - [Jim Albert](http://www-math.bgsu.edu/~albert/): Tennis momentum and situational statistics - TBC (15min)
-> - [Di Cooke](http://dicook.github.io/): Accessing data and developing analysis software, to study game strategies, with examples from tennis and soccer (15min) 
+> - [Di Cook](http://dicook.github.io/): Accessing data and developing analysis software, to study game strategies, with examples from tennis and soccer (15min) 
 > - Simon Harrison: Computational simulation of athletic performance for technique optimisation and injury risk reduction (15)
 > - Discussion - who's got ideas: problems and methods (30min)
 
