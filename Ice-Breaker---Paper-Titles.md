@@ -2,3 +2,5 @@
 2. Biomechanical analysis of freestyle in water polo with data plots. 
 2. Motivating change in coaching behaviours using emerging technology. 
 3. Injury prevention in cycling: improving data collection practices.
+4. Coaching decisions informed by data. 
+5. Coaching better decision making in athletes using data. 
