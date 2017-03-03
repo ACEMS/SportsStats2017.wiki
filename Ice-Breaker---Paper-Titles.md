@@ -4,3 +4,4 @@
 3. Injury prevention in cycling: improving data collection practices.
 4. Coaching decisions informed by data. 
 5. Coaching better decision making in athletes using data. 
+6. The role of perception in the heat: resistance versus aerobic exercise.
