@@ -1,8 +1,8 @@
-Welcome to the ACEMS SportsStats2016 Workshop wiki!
+Welcome to the ACEMS SportsStats2017 Workshop wiki!
 
 We're looking forward to seeing you on March 3rd at the ACEMS QUT node. 
 
-**Before the workshop** - Go to the [Issues page](https://github.com/ACEMS/SportsStats2016/issues) and see what ideas participants have put up, or add a new discussion topic you are interested in. 
+**Before the workshop** - Go to the [Issues page](https://github.com/ACEMS/SportsStats2017/issues) and see what ideas participants have put up, or add a new discussion topic you are interested in. 
 
 
 ## **Program** (TBC) 
