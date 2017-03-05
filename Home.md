@@ -13,6 +13,13 @@ Within the discussion at the conclusion of the workshop the following were ident
 >     - wearables
 >     - nutrition supplements (efficacy, legality, body image)
 >     - health
->5. Research Priorities
+>5. Research priorities
+>    - load management (injury & health) 
+>    - psychology 
+>    - sports technology 
+>6. Next workshop
+>    - time allocated for training 
+>    - more time spent exploring current problems and how to solve them
+
 
 
