@@ -9,10 +9,10 @@ Within the discussion at the conclusion of the workshop the following were ident
 >1. Training for Sports Researchers - R, Bayesian, visualisation, predictive modelling.
 >2. Journals (advocacy to create acceptance and awareness of a wider range of acceptable statistical methods)
 >3. Common stats issue - "Small n" 
->4. Opportunities; 
-> - wearables
-> - nutrition supplements (efficacy, legality, body image)
-> - health
+>4. Opportunities: 
+>     - wearables
+>     - nutrition supplements (efficacy, legality, body image)
+>     - health
 >5. Research Priorities
 
 
