@@ -24,4 +24,6 @@ Within the discussion at the conclusion of the workshop the following were ident
 *R Training Opportunities in Brisbane*
 > - [Foundations in R: Introduction to the Tidyverse](http://www.statsoc.org.au/events/ssai-events/introduction-to-the-tidyverse/)
 > - Brisbane Users of R Group (BURGr) - [Getting into R meetup: Welcome to new members](https://www.meetup.com/Brisbane-Users-of-R-Group-BURGr/) 
+
+*R Training Opportunities in Melbourne*
 > - Tutorials at WOMBAT MeDaScIn 2017, May 29-Jun 1 - [Reproducible research/analysis, web apps with shiny, data visualisation](http://www.datasciencemelbourne.com/medascin2017/)
