@@ -26,4 +26,4 @@ Within the discussion at the conclusion of the workshop the following were ident
 > - Brisbane Users of R Group (BURGr) - [Getting into R meetup: Welcome to new members](https://www.meetup.com/Brisbane-Users-of-R-Group-BURGr/) 
 
 *R Training Opportunities in Melbourne*
-> - Tutorials at WOMBAT MeDaScIn 2017, May 29-Jun 1 - [Reproducible research/analysis, web apps with shiny, data visualisation](http://www.datasciencemelbourne.com/medascin2017/)
+> - Tutorials at WOMBAT MeDaScIn 2017, May 29-Jun 1 - [Reproducible research/analysis, web apps with shiny, data visualisation, sports analytics, temporal visualisation and forecasting](http://www.datasciencemelbourne.com/medascin2017/)
