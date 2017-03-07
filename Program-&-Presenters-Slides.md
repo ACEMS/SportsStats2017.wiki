@@ -2,7 +2,7 @@
 
 10 - 11:00am Introductions
 
-> - [David Pyne](http://www.ausport.gov.au/ais/performance_support/physiology/our_team/prof_david_pyne), Australian Institute of Sports](http://www.ausport.gov.au/ais)(AIS) & University of Canberra (UC): Sports research in Australia – current activities and future trends (20min)
+> - [David Pyne](http://www.ausport.gov.au/ais/performance_support/physiology/our_team/prof_david_pyne), Australian Institute of Sports](http://www.ausport.gov.au/ais) (AIS) & University of Canberra (UC): Sports research in Australia – current activities and future trends (20min)
 
 > - [Jim Albert](http://www-math.bgsu.edu/~albert/), Bowling Green State University:   (20min)
 
