@@ -2,9 +2,9 @@ Thank you to those that participated in the ACEMS SportsStats2017 Workshop!
 
 It was great to have all the expertise in the room. I look forward to getting together again, and keeping the conversations going. 
 
-To see the ideas that came up during the workshop please see the [Issues page](https://github.com/ACEMS/SportsStats2017/issues). To comment on any issue, simply create a github account
+To see the ideas that came up during the workshop please see the [Issues page](https://github.com/ACEMS/SportsStats2017/issues). To comment on any issue, simply create a github account.
 
-Within the discussion at the conclusion of the workshop the following were identified as potential actions moving forward. 
+Within the discussion at the conclusion of the workshop, the following were identified as potential actions moving forward. 
 
 >1. Training for Sports Researchers - R, Bayesian, visualisation, predictive modelling.
 >2. Journals (advocacy to create acceptance and awareness of a wider range of acceptable statistical methods)
