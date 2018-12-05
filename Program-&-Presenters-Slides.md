@@ -1,4 +1,4 @@
-## **Program** (TBC) 
+## **Program**  
 
 10 - 11:00am Introductions
 
